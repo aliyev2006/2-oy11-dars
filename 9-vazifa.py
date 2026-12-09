@@ -7,10 +7,10 @@ toq = 0
 for num in nums:
     if num % 2 == 0:
         count_juft += 1
-        juft += 1
+        juft += num
     else:
         count_toq += 1
-        toq += 1
+        toq += num
 
 print("Juft sonlr soni: " , count_juft)
 print("Toq sonlr soni: " , count_toq)
